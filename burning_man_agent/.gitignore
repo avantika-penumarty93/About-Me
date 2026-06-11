@@ -1,0 +1,7 @@
+.env
+camps_cache_*.json
+*.xlsx
+__pycache__/
+*.pyc
+.playwright/
+.streamlit/secrets.toml
